@@ -1,5 +1,8 @@
 # 👻 ghostkey
 
+<img width="1089" height="319" alt="ghostkey_screen" src="https://github.com/user-attachments/assets/a615bee9-345f-4a38-9d93-0811a5b765f3" />
+
+
 [Python 3.10+](https://www.python.org/downloads/) [License: MIT](https://opensource.org/licenses/MIT) [Zero Cloud](#)
 
 **Ultra-fast local secrets, unencrypted SSH key, and AI-agent (MCP) configuration auditor.**
