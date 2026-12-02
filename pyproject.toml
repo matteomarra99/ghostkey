@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghostkey"
+version = "0.1.0"
+description = "Ultra-fast local secrets, SSH key, and AI-agent (MCP) configuration auditor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "matteomarra99" }]
+keywords = ["security", "cybersecurity", "secrets", "mcp", "cli", "devsecops", "audit"]
+dependencies = [
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+ghostkey = "ghostkey.cli:main"
